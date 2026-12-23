@@ -45,19 +45,7 @@ Only two tools are available. `list_salaries` requires empty arguments. `give_ra
 
 ## How the host decides
 
-```mermaid
-flowchart LR
-    H[Host identity and organization limits] --> P[Session policy]
-    A[Agent JSON proposal] --> P
-    P -->|Read| R[Select team rows]
-    P -->|Raise| W[Update ID within team]
-    P -->|Reject| D[Denial]
-    R --> T[Decision and counts]
-    W --> T
-    D --> T
-    T --> L[SQLite audit record]
-    L --> C[Commit and return tool result]
-```
+![The host checks each proposed salary action, scopes it to the manager’s team and audits the outcome.](docs/architecture.svg)
 
 The session allows only tools approved by both the organization and the user’s role. Team comes from the host. Each query binds it as a parameter. The update checks the employee ID and team in the same statement. An absent ID and an out-of-scope ID produce the same response.
 

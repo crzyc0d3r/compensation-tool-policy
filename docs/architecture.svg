@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 704" width="960" height="704" role="img" aria-labelledby="title desc" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">The host checks each proposed salary action, scopes it to the manager’s team and audits the outcome.</title>
+  <desc id="desc">Host identity and the agent’s JSON proposal meet at a policy check. A team read, an in-team raise or a denial leads to a SQLite audit record. A failed audit rolls back the change.</desc>
+  <rect x="1" y="1" width="958" height="702" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <rect x="70" y="26" width="350" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="268" y="63" font-size="25" font-weight="700" text-anchor="middle" fill="#10213a">Host identity</text>
+  <rect x="94" y="42" width="30" height="6" rx="3" fill="#277c83" stroke="none" stroke-width="1.6"/>
+  <rect x="94" y="52" width="30" height="6" rx="3" fill="#338f9c" stroke="none" stroke-width="1.6"/>
+  <rect x="94" y="62" width="30" height="6" rx="3" fill="#315e9c" stroke="none" stroke-width="1.6"/>
+  <rect x="533" y="26" width="364" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="738" y="63" font-size="25" font-weight="700" text-anchor="middle" fill="#10213a">Agent proposal</text>
+  <path d="M572.0 69v-9q0 -7 -10 -7v-7" stroke="#227b80" stroke-width="3" fill="none"/>
+  <circle cx="562" cy="44" r="4" fill="#227b80" stroke="none" stroke-width="2.5"/>
+  <path d="M572.0 69v-9q0 -7 10 -7v-7" stroke="#227b80" stroke-width="3" fill="none"/>
+  <circle cx="582" cy="44" r="4" fill="#227b80" stroke="none" stroke-width="2.5"/>
+  <circle cx="572" cy="66" r="4" fill="#10213a" stroke="none" stroke-width="2.5"/>
+  <text x="245" y="117" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Role, team and organization</text>
+  <text x="715" y="117" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Tool name and JSON arguments</text>
+  <path d="M245 135 V152 Q245 166 260 166 H395 Q410 166 410 180 V187" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(410 197)"/>
+  <path d="M715 135 V152 Q715 166 700 166 H565 Q550 166 550 180 V187" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(550 197)"/>
+  <rect x="227" y="201" width="506" height="82" rx="15" fill="#1e3147" stroke="#809bb8" stroke-width="1.6"/>
+  <text x="480" y="234" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Session policy</text>
+  <text x="480" y="262" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Check both permission lists and validate inputs.</text>
+  <path d="M480 283V337" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(480 347)"/>
+  <path d="M480 310 H193 Q177 310 177 326 V337" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(177 347)"/>
+  <path d="M480 310 H767 Q783 310 783 326 V337" stroke="#ffad79" stroke-width="3" fill="none" stroke-dasharray="8 8"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#ffad79" transform="translate(783 347)"/>
+  <text x="177" y="382" font-size="27" font-weight="700" text-anchor="middle" fill="#57e0cb">Read salaries</text>
+  <text x="177" y="496" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Select rows for</text>
+  <text x="177" y="521" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">the host’s team.</text>
+  <text x="480" y="382" font-size="27" font-weight="700" text-anchor="middle" fill="#8eb5ff">Give a raise</text>
+  <text x="480" y="496" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Match both employee</text>
+  <text x="480" y="521" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">ID and team.</text>
+  <text x="783" y="382" font-size="27" font-weight="700" text-anchor="middle" fill="#ffad79">Deny</text>
+  <text x="783" y="496" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Reject invalid calls</text>
+  <text x="783" y="521" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">or unmatched IDs.</text>
+  <rect x="99" y="401" width="156" height="18" rx="4" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <rect x="108" y="408" width="6" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="121" y="408" width="67.08" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="227" y="408" width="18" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="99" y="425" width="156" height="18" rx="4" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <rect x="108" y="432" width="6" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="121" y="432" width="85.8" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="227" y="432" width="18" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="99" y="449" width="156" height="18" rx="4" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <rect x="108" y="456" width="6" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="121" y="456" width="51.48" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="227" y="456" width="18" height="4" rx="2" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <rect x="408" y="438.5" width="25" height="28.5" rx="5" fill="#4a6da0" stroke="none" stroke-width="1.6"/>
+  <rect x="446" y="419" width="25" height="48" rx="5" fill="#4a6da0" stroke="none" stroke-width="1.6"/>
+  <rect x="484" y="401.75" width="25" height="65.25" rx="5" fill="#8eb5ff" stroke="none" stroke-width="1.6"/>
+  <path d="M541 464V417" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,12 7,12" fill="#8eb5ff" transform="translate(541 407)"/>
+  <path d="M783 397 l29 10 v18q0 27 -29 40q-29 -13 -29 -40v-18z" stroke="#ffad79" stroke-width="3" fill="#392a26"/>
+  <path d="M772 429h22" stroke="#ffad79" stroke-width="4" fill="none"/>
+  <path d="M177 542 V558 Q177 572 192 572 H291 Q306 572 306 586 V592" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(306 602)"/>
+  <path d="M783 542 V558 Q783 572 768 572 H669 Q654 572 654 586 V592" stroke="#ffad79" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#ffad79" transform="translate(654 602)"/>
+  <path d="M480 542V592" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(480 602)"/>
+  <rect x="154" y="607" width="652" height="73" rx="34" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <path d="M185 626v34a29 9 0 0 0 58 0v-34" fill="#103633" stroke="#57e0cb" stroke-width="2.6"/>
+  <path d="M185 626a29 9 0 0 0 58 0" stroke="#57e0cb" stroke-width="2.5" fill="none"/>
+  <path d="M185 643a29 9 0 0 0 58 0" stroke="#57e0cb" stroke-width="2.5" fill="none"/>
+  <ellipse cx="214" cy="626" rx="29" ry="9" fill="#317e75" stroke="#57e0cb" stroke-width="2.5"/>
+  <text x="514" y="637" font-size="23" font-weight="700" text-anchor="middle" fill="#10213a">Audit in SQLite, then commit</text>
+  <text x="514" y="662" font-size="19" font-weight="400" text-anchor="middle" fill="#10213a">Return the decision and row counts.</text>
+</svg>
